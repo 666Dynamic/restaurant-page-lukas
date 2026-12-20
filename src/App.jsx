@@ -1,14 +1,10 @@
-import RestaurantName from './RestaurantName'
-import WelcomeText from './WelcomeText'
-import OpeningHours from './OpeningHours'
+import HomePage from './HomePage'
 
 function App() {
   return (
     <>
     <div>
-      <RestaurantName />
-      <WelcomeText />
-      <OpeningHours />
+      <HomePage />
     </div>
     </>
   )
