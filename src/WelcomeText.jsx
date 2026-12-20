@@ -1,5 +1,5 @@
 function WelcomeText() {
-  return <p>Willkommen bei Tante Annas Brezeln, frisch gebacken jeden Tag!</p>
+  return <p className="text-lg text-center">Willkommen bei Tante Annas Brezeln, frisch gebacken jeden Tag!</p>
 }
 
 export default WelcomeText
