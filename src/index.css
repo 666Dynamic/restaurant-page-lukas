@@ -1,1 +1,12 @@
-@import "tailwindcss";  
+@import "tailwindcss";
+
+/* Eigene Schriftarten: danach gibt es die Klassen font-heading und font-body */
+@theme {
+  --font-heading: "Montserrat", "Helvetica Neue", sans-serif;
+  --font-body: "Nunito Sans", "Helvetica Neue", sans-serif;
+}
+
+/* Standardschrift für die ganze Seite */
+body {
+  font-family: var(--font-body);
+}

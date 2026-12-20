@@ -4,10 +4,12 @@ import HeroImage from './HeroImage'
 
 function HeroSection() {
   return (
-    <section className="space-y-4">
+    <section className="grid items-center gap-8 md:grid-cols-2">
+      <div className="space-y-4">
+        <RestaurantName />
+        <WelcomeText />
+      </div>
       <HeroImage />
-      <RestaurantName />
-      <WelcomeText />
     </section>
   )
 }

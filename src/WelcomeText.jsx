@@ -1,5 +1,17 @@
 function WelcomeText() {
-  return <p className="text-lg text-center">Willkommen bei Tante Annas Brezeln, frisch gebacken jeden Tag!</p>
+  return (
+    <>
+      <p className="text-lg text-[#525252]">
+        Handgemachte Brezeln, jeden Tag aus dem Ofen.
+      </p>
+      <a
+        href="#"
+        className="inline-block rounded-full bg-[#FDA30C] px-8 py-3 font-bold text-[#242021]"
+      >
+        Zur Speisekarte
+      </a>
+    </>
+  )
 }
 
 export default WelcomeText
