@@ -7,10 +7,10 @@ function FeaturedDishes() {
 
   return (
      <section>
-      <h2>Unsere Empfehlungen</h2>
-      <ul>
+      <h2 className="text-2xl font-bold text-[#000F9F] mt-8 mb-4">Unsere Empfehlungen</h2>
+      <ul className="space-y-3">
         {dishes.map((dish) => (
-          <li key={dish.name}>{dish.name} - {dish.price.toFixed(2)} €</li>
+          <li className="bg-white rounded-lg p-4 shadow" key={dish.name}>{dish.name} - {dish.price.toFixed(2)} €</li>
         ))}
       </ul>
     </section>
