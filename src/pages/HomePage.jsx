@@ -1,6 +1,6 @@
-import HeroSection from './HeroSection'
-import FeaturedDishes from './FeaturedDishes'
-import OpeningHours from './OpeningHours'
+import HeroSection from '../components/HeroSection'
+import FeaturedDishes from '../components/FeaturedDishes'
+import OpeningHours from '../components/OpeningHours'
 
 function HomePage() {
   return (

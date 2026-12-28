@@ -1,4 +1,9 @@
-function NavBar() {
+import { NavLink } from 'react-router-dom'
+
+function Navbar() {
+  const linkClass = ({ isActive }) =>
+    isActive ? 'border-b-2 border-[#FAF9F5] pb-1 font-bold' : 'hover:underline'
+
   return (
     <nav className="bg-[#000F9F] text-[#FAF9F5]">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-5">
@@ -7,15 +12,19 @@ function NavBar() {
         </span>
         <ul className="flex gap-6 text-base">
           <li>
-            <a href="#" className="border-b-2 border-[#FAF9F5] pb-1 font-bold">
+            <NavLink to="/" end className={linkClass}>
               Startseite
-            </a>
+            </NavLink>
           </li>
           <li>
-            <a href="#">Speisekarte</a>
+            <NavLink to="/speisekarte" className={linkClass}>
+              Speisekarte
+            </NavLink>
           </li>
           <li>
-            <a href="#">Kontakt</a>
+            <NavLink to="/kontakt" className={linkClass}>
+              Kontakt
+            </NavLink>
           </li>
         </ul>
       </div>
@@ -23,4 +32,4 @@ function NavBar() {
   )
 }
 
-export default NavBar
+export default Navbar
